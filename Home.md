@@ -11,6 +11,9 @@ pgm1.jpg, pgm2.jpg, pgm3.jpg, pgm4.jpg
 
 箭頭
 big:100 X 76
+to.jpg
 (17, 37) (86, 37)
 (17, 37) (33, 24)
 (17, 37) (33, 48)
+mobile:19 X 15
+tom.jpg
